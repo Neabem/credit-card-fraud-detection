@@ -200,9 +200,8 @@ credit-card-fraud-detection/
 
 ---
 
-## 👨‍💻 Author & Engineering Profile
+## 👨‍💻 Author
 
 **Omosaiye Nehemiah**  
-* B.Tech Mathematics (Second Class Upper, CGPA 4.25/5.00), Federal University of Technology Owerri (FUTO)  
-* Specialized in Machine Learning Systems, Asymmetric Risk Optimization, and Explainable AI (SHAP)  
+* Portfolio: [neabem.github.io](https://neabem.github.io)  
 * GitHub: [@Neabem](https://github.com/Neabem)
